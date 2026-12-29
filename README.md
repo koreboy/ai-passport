@@ -1,12 +1,16 @@
 # AI Passport · 0.2 Preview
 
+**[Download AI-Passport-0.2.html · 다운로드](https://github.com/koreboy/ai-passport/releases/download/v0.2.0/AI-Passport-0.2.html)**　·　[Release & checksum](https://github.com/koreboy/ai-passport/releases/tag/v0.2.0)
+
+Save the file and open it in your browser. HTML 파일을 저장한 뒤 브라우저에서 열어 주세요.
+
 **Bring selected notes into your next AI chat.** Collect preferences, goals, background and constraints. Review exactly what will leave your clipboard or be saved as a file. No account, API key or Python installation required for the desktop browser edition.
 
 [한국어 안내](#한국어-안내) · [Open the source file](index.html) · [Release checks](RELEASE.md)
 
 ## Try it
 
-Download the raw [index.html](index.html) file and open the saved file in a recent desktop browser. English and 한국어 are available at the top right. The default follows your browser language with English as the fallback.
+Download the HTML file above and open the saved file in a recent desktop browser. English and 한국어 are available at the top right. The default follows your browser language with English as the fallback.
 
 1. Choose **Try sample**. Two notes are included. The fictional email is unchecked.
 2. Include the third note. Verify that the output shows `[REDACTED]`. The original remains visible in the editor.
